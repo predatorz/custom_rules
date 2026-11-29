@@ -27,5 +27,4 @@
 #@@||x1337x.se
 ## Custom Unblock
 @@||honeygain.com^
-@@||revanced.net^
 @@||brave.com^
