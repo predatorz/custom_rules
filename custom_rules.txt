@@ -2,3 +2,5 @@
 ## Custom Unblock
 @@||honeygain.com^
 @@||brave.com^
+## Custom Block
+||bnc.lt^
