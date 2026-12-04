@@ -1,6 +1,6 @@
-## Custom Filtering Rules  -- Updated on 29/11/2026 ##
+## Custom Filtering Rules  -- Updated on 04/12/2026 ##
 ## Custom Unblock
 @@||honeygain.com^
 @@||brave.com^
 ## Custom Block
-||bnc.lt^
+||bnc.lt^ 
