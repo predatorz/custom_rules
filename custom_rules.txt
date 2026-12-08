@@ -9,3 +9,4 @@
 ||api.taboola.com^
 ||appsflyer.com^
 ||app.adjust.com^
+||siftscience.com^
