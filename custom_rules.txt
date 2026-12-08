@@ -1,7 +1,9 @@
-## Custom Filtering Rules  -- Updated on 06/12/2026 ##
+## Custom Filtering Rules  -- Updated on 08/12/2026 ##
 ## Custom Unblock
 @@||honeygain.com^
 @@||brave.com^
 ## Custom Block
 ||bnc.lt^ 
 ||inmobi.com^
+||cdn.taboola.com^
+||api.taboola.com^
