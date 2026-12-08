@@ -7,3 +7,5 @@
 ||inmobi.com^
 ||cdn.taboola.com^
 ||api.taboola.com^
+||appsflyer.com^
+||app.adjust.com^
