@@ -1,7 +1,24 @@
-## Custom Filtering Rules  -- Updated on 08/12/2026 ##
+## Custom Filtering Rules  -- Updated on 14/12/2026 ##
 ## Custom Unblock
 @@||honeygain.com^
 @@||brave.com^
+## Unblock for Facebook and Instagram App
+@@||b-graph.facebook.com^
+@@||b-graph-fallback.facebook.com^
+@@||star.fallback.c10r.facebook.com^
+@@||star.c10r.facebook.com^
+@@||connect.facebook.com^
+@@||connect.facebook.net^
+@@||graph.facebook.com^
+@@||graph-fallback.facebook.com^
+@@||z-m-graph.facebook.com^
+@@||graph.fbpigeon.com^
+@@||graph.instagram.com^
+@@||graph-fallback.instagram.com^
+@@||graph.whatsapp.com^
+@@||graph.whatsapp.net^
+@@||mqtt-mini.facebook.com^
+@@||web.facebook.com^
 ## Custom Block
 ||bnc.lt^ 
 ||inmobi.com^
