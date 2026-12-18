@@ -1,4 +1,4 @@
-## Custom Filtering Rules  -- Updated on 14/12/2026 ##
+## Custom Filtering Rules  -- Updated on 18/12/2026 ##
 ## Custom Unblock
 @@||honeygain.com^
 @@||brave.com^
@@ -27,3 +27,4 @@
 ||appsflyer.com^
 ||app.adjust.com^
 ||siftscience.com^
+||connatix.com^
