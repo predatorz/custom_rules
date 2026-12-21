@@ -33,3 +33,4 @@
 ||analytics.twitter.com^
 ||i.instagram.com^
 ||widgets.pinterest.com^
+||smetrics.samsung.com^
