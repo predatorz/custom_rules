@@ -1,4 +1,4 @@
-## Custom Filtering Rules  -- Updated on 21/12/2026 ##
+## Custom Filtering Rules  -- Updated on 28/12/2026 ##
 ## Custom Unblock
 @@||honeygain.com^
 @@||brave.com^
@@ -34,3 +34,4 @@
 ||i.instagram.com^
 ||widgets.pinterest.com^
 ||smetrics.samsung.com^
+||ironsource.mobi^^
