@@ -35,3 +35,4 @@
 ||widgets.pinterest.com^
 ||smetrics.samsung.com^
 ||ironsource.mobi^^
+||quantcast.com^
