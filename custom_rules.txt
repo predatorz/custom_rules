@@ -37,3 +37,4 @@
 ||ironsource.mobi^^
 ||quantcast.com^
 ||statdynamic.com^
+||onetrust.com^
