@@ -36,3 +36,4 @@
 ||smetrics.samsung.com^
 ||ironsource.mobi^^
 ||quantcast.com^
+||statdynamic.com^
