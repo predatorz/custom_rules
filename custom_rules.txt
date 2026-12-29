@@ -1,4 +1,4 @@
-## Custom Filtering Rules  -- Updated on 28/12/2026 ##
+## Custom Filtering Rules  -- Updated on 30/12/2026 ##
 ## Custom Unblock
 @@||honeygain.com^
 @@||brave.com^
@@ -38,3 +38,7 @@
 ||quantcast.com^
 ||statdynamic.com^
 ||onetrust.com^
+||cdn.cookielaw.org^
+||cookiebot.com^
+||consent.trustarc.com^
+||cdn.privacy-mgmt.com^
