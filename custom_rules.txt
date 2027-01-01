@@ -1,4 +1,4 @@
-## Custom Filtering Rules  -- Updated on 30/12/2026 ##
+## Custom Filtering Rules  -- Updated on 02/01/2027 ##
 ## Custom Unblock
 @@||honeygain.com^
 @@||brave.com^
@@ -42,3 +42,19 @@
 ||cookiebot.com^
 ||consent.trustarc.com^
 ||cdn.privacy-mgmt.com^
+||ngfts.lge.com^
+||sdk.privacy-center.org^
+||app.usercentrics.eu^
+||cmp.osano.com^
+||anrdoezrs.net^
+||dpbolvw.net^
+||shareasale.com^
+||t.pepperjamnetwork.com^
+||awin1.com^
+||zenaps.com^
+||prf.hn^
+||linksynergy.com^
+||skimresources.com^
+||redirectingat.com^
+||viglink.com^
+||vk.com^
